@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>On-site Chair Massage for Your Team | Office Massage Malta</title>
+<meta name="description" content="On-site chair massage that shows your team they’re appreciated. 15 to 25 minutes per person, fully clothed, no oils or creams, at your workplace in Malta.">
+<meta name="theme-color" content="#115F59">
+<link rel="icon" href="/images/logo-mark.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Office Massage Malta brand: teal #5FB2AC, dark teal #115F59, charcoal #212529, Jost. */
+:root{
+  color-scheme:light;
+  --teal:#5FB2AC;--teal-d:#115F59;--teal-dd:#0c4743;--ink:#212529;--ink2:#495057;--muted:#6c757d;
+  --tint:#eef7f6;--tint2:#dcefed;--line:#e3ecea;--white:#fff;
+  --r:18px;--shadow:0 18px 48px rgba(17,95,89,.12);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink2);font:400 17px/1.6 'Jost',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{margin:0;color:var(--ink);font-weight:600;line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--teal-d);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1140px;margin-inline:auto;padding-inline:20px}
+.narrow{max-width:720px}
+.h2{font-size:clamp(1.9rem,6vw,2.75rem)}
+.lead{margin-top:14px;font-size:1.08rem;color:var(--ink2);max-width:36em}
+.section{padding-block:72px;scroll-margin-top:12px}
+.tint{background:var(--tint)}
+.center{text-align:center}
+.center .lead{margin-inline:auto}
+
+/* button */
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;padding:14px 24px;border:0;border-radius:12px;background:var(--teal-d);color:#fff;font:600 1.05rem/1.2 'Jost',sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 10px 24px rgba(17,95,89,.22);transition:background .15s ease,transform .15s ease}
+.btn:hover{background:var(--teal-dd)}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.65;cursor:wait}
+.btn svg{width:20px;height:20px;flex:none;transition:transform .2s ease}
+.btn:hover svg{transform:translateX(3px)}
+.btn--ghost{background:#fff;color:var(--teal-d);box-shadow:inset 0 0 0 1.5px var(--teal-d)}
+.btn--ghost:hover{background:var(--tint)}
+.btn--wa{background:#1f8f4e;box-shadow:0 10px 24px rgba(31,143,78,.22)}
+.btn--wa:hover{background:#18763f}
+.cta-row{margin-top:28px;max-width:420px}
+.center .cta-row{margin-inline:auto}
+
+/* header */
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:38px;height:38px}
+.brand span{font:600 1.02rem/1.1 'Jost',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-d)}
+.top__rate{display:inline-flex;align-items:center;gap:7px;color:var(--ink);font-weight:600;font-size:.95rem;white-space:nowrap;text-decoration:none}
+.top__rate svg{width:18px;height:18px}
+.top__rate small{font-size:.85rem;font-weight:400;color:var(--muted)}
+.top .btn{display:none;width:auto;min-height:44px;padding:10px 18px;font-size:.98rem;box-shadow:none}
+
+@media (max-width:420px){.brand span{font-size:.9rem}}
+
+/* hero */
+.hero{padding:16px 0 48px;background:linear-gradient(180deg,var(--tint) 0%,#fff 100%)}
+.hero__grid{display:grid;gap:22px;grid-template-areas:"photo" "copy" "form"}
+.hero__copy{grid-area:copy}.hero__photo{grid-area:photo}.hero__form{grid-area:form}
+.hero__photo{margin:0}
+.hero__photo img{width:100%;aspect-ratio:2.15/1;object-fit:cover;object-position:50% 28%;border-radius:18px}
+.hero h1{font-size:clamp(1.85rem,8.4vw,3.2rem);line-height:1.04}
+.hero h1 em{font-style:normal;color:var(--teal-d)}
+.hero__sub{margin-top:12px;font-size:1.1rem;line-height:1.5;max-width:30em}
+.hero__for{margin-bottom:10px;font-size:clamp(.78rem,3.4vw,.95rem);font-weight:600;letter-spacing:.1em;line-height:1.3;text-transform:uppercase;color:var(--teal-d)}
+.hero__key{margin-top:12px;font-size:1.15rem;font-weight:600;line-height:1.3;color:var(--ink)}
+.rating{display:flex;align-items:center;gap:12px;margin-top:18px;text-decoration:none}
+.faces{display:flex}
+.faces img{width:34px;height:34px;border-radius:50%;border:2px solid #fff;margin-left:-10px;object-fit:cover}
+.faces img:first-child{margin-left:0}
+.rating__txt{font-size:.92rem;line-height:1.3;color:var(--ink2)}
+.rating__txt b{color:var(--ink);font-weight:600}
+.stars{color:#f4b400;letter-spacing:1px}
+.ticks{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;color:var(--ink);font-weight:500}
+.ticks li::before{content:'';flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 12.5l3.5 3.5L17.5 8.5' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat,var(--teal)}
+
+/* form card */
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:22px 18px 20px;scroll-margin-top:84px}
+.card__head{display:flex;align-items:center;gap:12px}
+.card__head img{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 20%;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--teal)}
+.card__head strong{display:block;color:var(--ink);font-size:1.05rem;line-height:1.2}
+.card__head small{display:block;margin-top:2px;font-size:.85rem;line-height:1.35;color:var(--ink2)}
+.card__count{margin-left:auto;font-size:.82rem;font-weight:600;color:var(--teal-d);white-space:nowrap}
+.bar{height:5px;margin:16px 0 18px;border-radius:5px;background:var(--tint2);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--teal-d);border-radius:5px;transition:width .35s cubic-bezier(.2,.7,.2,1)}
+.q{animation:rise .3s ease both}
+.q__title{font-size:1.4rem;font-weight:600;line-height:1.2;color:var(--ink);outline:none}
+.q__hint{margin-top:6px;font-size:.95rem}
+.q__options{display:grid;gap:10px;margin-top:16px}
+.q__options--2{grid-template-columns:1fr 1fr}
+.opt{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:12px 16px;text-align:left;font:500 1.02rem/1.25 'Jost',sans-serif;color:var(--ink);background:var(--tint);border:1px solid #4a9a94;border-radius:12px;cursor:pointer;transition:border-color .15s ease,background .15s ease}
+.opt:hover{border-color:var(--teal-d);background:var(--tint2)}
+.opt small{display:block;font-size:.82rem;font-weight:400;color:var(--muted)}
+.opt::after{content:'';margin-left:auto;flex:none;width:8px;height:8px;border-top:2px solid var(--teal-d);border-right:2px solid var(--teal-d);transform:rotate(45deg)}
+.q__options--2 .opt{justify-content:center;text-align:center;font-weight:600}
+.q__options--2 .opt::after{display:none}
+.field{display:block;margin-top:12px;font-size:.9rem;font-weight:500;color:var(--ink)}
+.field small{font-weight:400;color:var(--muted)}
+.field input{display:block;width:100%;margin-top:6px;padding:13px 14px;font:400 16px 'Jost',sans-serif;color:var(--ink);background:#fff;border:1px solid #7d918f;border-radius:10px;transition:border-color .15s ease,box-shadow .15s ease}
+.field input:focus{outline:none;border-color:var(--teal-d);box-shadow:0 0 0 3px rgba(95,178,172,.28)}
+.card .btn{margin-top:18px}
+.back{display:inline-block;margin-top:10px;padding:6px 0;background:none;border:0;font-size:.9rem;color:var(--muted);text-decoration:underline;cursor:pointer}
+.legal{margin-top:12px;font-size:.8rem;line-height:1.5;color:var(--muted)}
+.card__foot{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.card__foot svg{width:16px;height:16px;color:var(--teal-d)}
+
+/* framed photo (pro presentation, never a bare full-bleed photo) */
+.frame{margin:0;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+.frame img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.frame figcaption{display:flex;align-items:center;gap:10px;padding:12px 16px;font-size:.88rem;color:var(--ink2)}
+.frame figcaption i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--teal)}
+
+/* logos */
+.logos{padding:34px 0;border-block:1px solid var(--line)}
+.logos p{text-align:center;font-size:.9rem;color:var(--muted)}
+.marquee{display:flex;margin-top:18px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.logos ul{list-style:none;margin:0;padding:0 56px 0 0;flex:none;min-width:100%;display:flex;align-items:center;justify-content:space-between;gap:56px;animation:marquee 32s linear infinite}
+.logos li{flex:none}
+.marquee:hover ul{animation-play-state:paused}
+@keyframes marquee{to{transform:translateX(-100%)}}
+.logos img{height:30px;width:auto;max-width:none;filter:grayscale(1);opacity:.7}
+.logos img.tall{height:40px}
+
+/* steps */
+.how{display:grid;gap:30px;margin-top:30px;align-items:center}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:2px 16px;padding:18px;border-radius:var(--r);background:#fff;border:1px solid var(--line)}
+.steps li::before{content:counter(s);grid-row:span 2;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--teal-d);color:#fff;font-weight:600}
+.steps h3{font-size:1.15rem;align-self:end}
+
+/* formats */
+.formats{display:grid;gap:14px;margin-top:30px}
+.fmt{padding:24px 22px;border-radius:var(--r);background:#fff;border:1px solid var(--line)}
+.fmt--feat{border:2px solid var(--teal-d);box-shadow:var(--shadow)}
+.fmt__top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.fmt h3{font-size:1.4rem}
+.fmt__price{font-size:1.5rem;font-weight:600;color:var(--teal-d);white-space:nowrap}
+.fmt__price small{font-size:.85rem;font-weight:400;color:var(--muted)}
+.fmt__time{margin-top:2px;font-size:.92rem;color:var(--muted)}
+.fmt table{width:100%;margin-top:16px;border-collapse:collapse;font-size:.98rem}
+.fmt td{padding:10px 0;border-top:1px solid var(--line)}
+.fmt td:last-child{text-align:right;white-space:nowrap;color:var(--muted)}
+.fmt td b{color:var(--ink);font-weight:600}
+.pill{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--tint2);color:var(--teal-d);font-size:.72rem;font-weight:600;vertical-align:2px}
+.note{margin-top:18px;font-size:.92rem;color:var(--muted)}
+.fmt__per{margin-top:2px;font-size:.95rem;font-weight:500;color:var(--teal-d)}
+.regular{display:grid;gap:28px;align-items:center}
+.ways{display:grid;gap:12px;margin-top:22px}
+.way{display:flex;gap:14px;padding:18px;border-radius:var(--r);background:#fff;border:1px solid var(--line)}
+.way svg{flex:none;width:28px;height:28px;color:var(--teal-d)}
+.way h3{font-size:1.15rem}
+.way p{margin-top:4px}
+
+/* reviews */
+.score{display:inline-flex;align-items:center;gap:14px;margin-top:20px;padding:12px 18px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.score b{font-size:2rem;font-weight:600;line-height:1;color:var(--ink)}
+.score .g{width:26px;height:26px}
+.score span{font-size:.92rem;line-height:1.3;text-align:left}
+.companies{display:grid;gap:14px;margin-top:34px}
+.co{margin:0;padding:22px;border-radius:var(--r);background:var(--teal-d);color:#e6f3f1}
+.co p{font-size:1.04rem;line-height:1.55}
+.co footer{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.9rem;color:#bfe0dc}
+.co footer img{height:24px;width:auto;padding:4px 8px;border-radius:6px;background:#fff;box-sizing:content-box}
+/* phone: swipe sideways, so the proof does not turn into a very long scroll */
+.reviews{display:flex;gap:12px;margin:14px -20px 0;padding:2px 20px 14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px}
+.reviews .review{flex:0 0 84%;scroll-snap-align:start}
+.review{margin:0;padding:20px;border-radius:var(--r);background:#fff;border:1px solid var(--line)}
+.review header{display:flex;align-items:center;gap:12px}
+.review header img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.review header strong{display:block;color:var(--ink);font-weight:600;line-height:1.2;text-transform:capitalize}
+.review header small{font-size:.8rem;color:var(--muted)}
+.review .g{margin-left:auto;width:22px;height:22px;flex:none}
+.review .stars{display:block;margin-top:12px}
+.review p{margin-top:6px;font-size:1rem;line-height:1.55}
+.review mark{background:linear-gradient(transparent 58%,var(--tint2) 58%);color:var(--ink)}
+.reviews__foot{margin-top:18px;text-align:center;font-size:.88rem;color:var(--muted)}
+.reviews__foot a{color:var(--teal-d);font-weight:500}
+
+/* founder */
+.founder{display:grid;gap:30px;align-items:center}
+.founder__pic{position:relative;max-width:420px}
+.founder__pic img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:24px}
+.founder__badge{position:absolute;left:16px;bottom:16px;right:16px;padding:12px 16px;border-radius:14px;background:rgba(255,255,255,.95);box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.founder__badge strong{display:block;color:var(--ink)}
+.founder__badge span{font-size:.85rem;color:var(--muted)}
+.facts{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.facts li{padding:16px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.facts b{display:block;font-size:1.5rem;font-weight:600;line-height:1.1;color:var(--teal-d)}
+.facts span{font-size:.88rem;color:var(--ink2)}
+
+/* faq */
+.faq{margin-top:26px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;list-style:none;cursor:pointer;font-size:1.1rem;font-weight:600;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'';flex:none;width:22px;height:22px;border-radius:50%;background:linear-gradient(var(--teal-d),var(--teal-d)) center/10px 2px no-repeat,linear-gradient(var(--teal-d),var(--teal-d)) center/2px 10px no-repeat,var(--tint);transition:transform .2s ease}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 18px}
+
+/* final */
+.final{padding:72px 0;background:var(--teal-d);color:#e6f3f1;text-align:center}
+.final h2{color:#fff}
+.final .lead{color:#cfe8e5;margin-inline:auto}
+.final .btn{background:#fff;color:var(--teal-d)}
+.final .btn:hover{background:var(--tint)}
+.final small{display:block;margin-top:16px;font-size:.92rem;color:#bfe0dc}
+.final small a{color:#fff}
+
+.foot{padding:36px 0 110px;background:var(--teal-dd);color:#a9cfcb;font-size:.9rem}
+.foot .brand span{color:#fff}
+.foot p{margin-top:12px}
+.foot a{color:#fff}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .3s ease}
+.sticky .btn{max-width:520px;margin:0 auto;min-height:52px}
+.sticky.off{transform:translateY(110%)}
+
+/* cookie choice for the Meta pixel */
+.cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;align-items:center;gap:8px;max-width:520px;margin-inline:auto;padding:8px 8px 8px 14px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 40px rgba(12,71,67,.2);font-size:.82rem;line-height:1.35}
+.cookies p{flex:1}
+.cookies button{min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--teal-d);background:#fff;color:var(--teal-d);font-weight:600;cursor:pointer}
+
+/* thank-you + booking */
+.booking{display:block;width:100%;height:760px;margin-top:22px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.done{padding:48px 0 90px;background:linear-gradient(180deg,var(--tint) 0%,#fff 60%)}
+.done img.face{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 20%;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--teal);margin-bottom:18px}
+.done h1{font-size:clamp(2rem,7vw,2.8rem);outline:none}
+.done .card{margin-top:26px}
+.done .card p+p{margin-top:8px}
+.done .card .btn+.btn{margin-top:10px}
+
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* mobile: photo, headline, form. The rating sits in the header so the form stays on the first screen */
+@media (max-width:999px){.hero .rating{display:none}.brand span{max-width:10.5em}}
+@media (min-width:760px){
+  .wrap{padding-inline:36px}
+  .card{padding:28px 28px 24px}
+  .formats{grid-template-columns:1fr 1fr}
+  .reviews{display:grid;grid-template-columns:1fr 1fr;margin-inline:0;padding-inline:0;overflow:visible}
+  .companies{grid-template-columns:repeat(3,1fr)}
+  .logos img{height:28px}.logos img.tall{height:38px}
+}
+@media (min-width:1000px){
+  .section{padding-block:100px}
+  .hero{padding:44px 0 64px}
+  .hero__grid{grid-template-columns:minmax(0,1fr) minmax(0,460px);grid-template-areas:"copy form" "photo form";gap:26px 56px;align-items:start}
+  .hero__photo img{aspect-ratio:16/8.6}
+  .hero__form{align-self:center}
+  .how{grid-template-columns:1fr 1fr;gap:56px}
+  .reviews{grid-template-columns:repeat(3,1fr)}
+  .regular{grid-template-columns:1fr 1fr;gap:56px}
+  .top__rate{display:none}.top .btn{display:flex}
+  .founder{grid-template-columns:420px 1fr;gap:64px}
+  .sticky{display:none}
+  .foot{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .marquee ul{flex:1;flex-wrap:wrap;justify-content:center;gap:18px 34px;padding:0}
+  .marquee ul+ul{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Office Massage Malta"><img src="/images/logo-mark.webp" alt="" width="38" height="38"><span>Office Massage Malta</span></a>
+    <a class="top__rate" href="#reviews" aria-label="Rated 5.0 on Google from 327 reviews"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#glogo"/></svg>5.0 <span class="stars" aria-hidden="true">&#9733;</span><small>(327)</small></a>
+    <a class="btn" href="#quote">Discuss massage for your team</a>
+  </div>
+</header>
+
+<main id="landing">
+<!-- HERO: headline, then the form (first thing on mobile after the headline) -->
+<section class="hero" id="top">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="hero__for">For HR and office managers in Malta</p>
+      <h1>On-site chair massage that shows your team <em>they&rsquo;re appreciated</em></h1>
+      <p class="hero__sub">Give your team a moment to unwind. We bring the equipment and send the booking timetable.</p>
+      <p class="hero__key">Fully clothed &middot; No oils or creams</p>
+      <a class="rating" href="#reviews">
+        <span class="faces" aria-hidden="true"><img src="/images/reviews/natalie-couto.webp" alt=""><img src="/images/reviews/giancarlo-mattielli.webp" alt=""><img src="/images/reviews/davinia-agius.webp" alt=""><img src="/images/reviews/marcus-lenker.webp" alt=""></span>
+        <span class="rating__txt"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>5.0 on Google</b><br>from 327 reviews</span>
+      </a>
+    </div>
+    <figure class="hero__photo"><img src="/images/chair-massage-1200.webp" srcset="/images/chair-massage-760.webp 760w, /images/chair-massage-1200.webp 1200w" sizes="(min-width:1000px) 560px, 92vw" alt="An office worker, fully clothed, receiving a chair massage on a blue massage chair" width="1200" height="800" fetchpriority="high"></figure>
+
+    <div class="hero__form">
+    <form class="card" id="quote" novalidate>
+      <div class="card__head"><img src="/images/rudolf-720.webp" alt="" width="56" height="56"><div><strong>Rudolf Meszesi</strong><small>Founder and massage therapist<br>20+ years&rsquo; experience</small></div><span class="card__count" id="qCount"></span></div>
+      <div class="bar"><i id="qBar"></i></div>
+
+      <div class="q" data-field="team_size"><p class="q__title">How many people are in your team?</p><div class="q__options q__options--2">
+        <button type="button" class="opt" data-value="5-10">5 to 10</button>
+        <button type="button" class="opt" data-value="11-20">11 to 20</button>
+        <button type="button" class="opt" data-value="21-50">21 to 50</button>
+        <button type="button" class="opt" data-value="51+">51 or more</button>
+      </div></div>
+
+      <div class="q" data-field="planning" hidden><p class="q__title">What are you planning?</p><div class="q__options">
+        <button type="button" class="opt" data-value="Regular visits">Regular visits through the year<small>Monthly, every two weeks or your own rhythm</small></button>
+        <button type="button" class="opt" data-value="One-off day">A one-off day<small>An appreciation day, wellbeing week or company event</small></button>
+        <button type="button" class="opt" data-value="Not sure yet">Not sure yet<small>Rudolf will recommend a format</small></button>
+      </div></div>
+
+      <div class="q" data-field="role" hidden><p class="q__title">What is your role?</p><div class="q__options">
+        <button type="button" class="opt" data-value="HR or People team">HR or People team</button>
+        <button type="button" class="opt" data-value="Office manager">Office manager</button>
+        <button type="button" class="opt" data-value="Owner or director">Business owner or director</button>
+        <button type="button" class="opt" data-value="Another role">Another role</button>
+      </div></div>
+
+      <div class="q" hidden>
+        <p class="q__title">Where would we come?</p>
+        <label class="field">Company<input name="company" type="text" required autocomplete="organization"></label>
+        <label class="field">Workplace location<input name="location" type="text" required placeholder="e.g. St Julian's, Birkirkara"></label>
+        <button type="button" class="btn" data-next>Continue <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+
+      <div class="q" hidden>
+        <p class="q__title">Where should Rudolf send your quote?</p>
+        <label class="field">Your name<input name="name" type="text" required autocomplete="name"></label>
+        <label class="field">Work email<input name="email" type="email" required autocomplete="email" inputmode="email"></label>
+        <label class="field">Phone <small>(for a quick call or WhatsApp)</small><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9+ \(\)\-]{8,}" placeholder="+356"></label>
+        <button type="submit" class="btn" id="qSubmit">Get my quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <p class="legal">We use your details only to answer your enquiry. <a href="https://officemassagemalta.com/privacy/" target="_blank" rel="noopener">Privacy notice</a>.</p>
+      </div>
+
+      <button type="button" class="back" id="qBack" hidden>Back</button>
+      <p class="card__foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>About a minute. No obligation.</p>
+    </form>
+      <ul class="ticks">
+        <li>15 to 25 minutes per person, at your workplace</li>
+        <li>All we need is a small meeting room or quiet corner</li>
+        <li>A quote and available dates within one working day</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- LOGOS -->
+<section class="logos" aria-label="Clients">
+  <div class="wrap">
+    <p>Trusted by teams across Malta</p>
+    <div class="marquee" id="marquee"><ul>
+      <li><img src="/images/logos/logo-medirect.png" alt="MeDirect" width="210" height="51"></li>
+      <li><img src="/images/logos/logo-hudson.png" alt="Hudson" width="563" height="239" class="tall"></li>
+      <li><img src="/images/logos/logo-nolimit.png" alt="Nolimit City" width="210" height="57"></li>
+      <li><img src="/images/logos/logo-momentum.png" alt="Momentum Group" width="210" height="41"></li>
+      <li><img src="/images/logos/logo-immense.png" alt="Immense Group" width="600" height="331" class="tall"></li>
+      <li><img src="/images/logos/logo-alberta.png" alt="Alberta" width="105" height="80" class="tall"></li>
+      <li><img src="/images/logos/logo-megapixel.png" alt="Megapixel Group" width="143" height="80" class="tall"></li>
+      <li><img src="/images/logos/logo-wis.png" alt="WIS" width="99" height="80" class="tall"></li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+  <div class="wrap">
+    <h2 class="h2">You pick the date. We run the day.</h2>
+    <p class="lead">Your part takes a few minutes. Here is how a visit works from start to finish.</p>
+    <div class="how">
+      <ol class="steps">
+        <li><h3>Tell us your team size</h3><p>We reply within one working day with a quote and available dates, and you choose the one that suits you.</p></li>
+        <li><h3>We send the booking timetable</h3><p>Your colleagues choose their own 15 to 25 minute slots, so there is no back-and-forth for you to organise.</p></li>
+        <li><h3>We arrive and set up</h3><p>We bring the massage chair and everything else. Everyone stays fully clothed and goes straight back to work afterwards.</p></li>
+      </ol>
+      <figure class="frame"><img src="/images/rudolf-massaging-office.webp" alt="Rudolf giving a chair massage to an employee in an office" loading="lazy" width="900" height="1350" style="aspect-ratio:4/5;object-position:50% 35%"><figcaption><i></i>Rudolf giving a chair massage in an office</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FORMATS + PRICE -->
+<section class="section tint" id="formats">
+  <div class="wrap">
+    <h2 class="h2">How many people would you like to include?</h2>
+    <p class="lead">Numbers are based on one massage therapist. Session lengths can be adjusted, and larger teams are usually spread across several days.</p>
+    <div class="formats">
+      <div class="fmt fmt--feat">
+        <div class="fmt__top"><h3>Full day</h3><p class="fmt__price">&euro;450 <small>/ day</small></p></div>
+        <p class="fmt__per">About &euro;32 per person with 14 people</p>
+        <p class="fmt__time">9:00am to 3:00pm</p>
+        <table><tbody>
+          <tr><td><b>Up to 11</b> people</td><td>25 min each</td></tr>
+          <tr><td><b>Up to 14</b> people <span class="pill">Most popular</span></td><td>20 min each</td></tr>
+          <tr><td><b>Up to 18</b> people</td><td>15 min each</td></tr>
+        </tbody></table>
+      </div>
+      <div class="fmt">
+        <div class="fmt__top"><h3>Half day</h3><p class="fmt__price"><small>Ask for a quote</small></p></div>
+        <p class="fmt__time">3 hours</p>
+        <table><tbody>
+          <tr><td><b>Up to 6</b> people</td><td>25 min each</td></tr>
+          <tr><td><b>Up to 8</b> people <span class="pill">Most popular</span></td><td>20 min each</td></tr>
+          <tr><td><b>Up to 10</b> people</td><td>15 min each</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+    <div class="cta-row"><a class="btn" href="#quote">Discuss massage for your team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<!-- REGULAR VISITS -->
+<section class="section">
+  <div class="wrap regular">
+    <figure class="frame"><img src="/images/office-800.webp" alt="Rudolf giving a chair massage in an office while a colleague smiles and works on her laptop" loading="lazy" width="800" height="800" style="aspect-ratio:1"></figure>
+    <div>
+      <h2 class="h2">A thank-you your team can look forward to all year</h2>
+      <p class="lead">Start with one day. If your team wants it again, put the next visits in the calendar and every one follows the same simple process.</p>
+      <div class="ways">
+        <div class="way"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg><div><h3>Regular visits</h3><p>A block of days across the year, monthly or every two weeks. Something your team can count on, at a lower price per day.</p></div></div>
+        <div class="way"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2zM12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg><div><h3>A one-off day</h3><p>A way to say thank you: an appreciation day, a wellbeing week or a company event. One date and one invoice.</p></div></div>
+      </div>
+      <div class="cta-row"><a class="btn" href="#quote">Discuss massage for your team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section tint" id="reviews">
+  <div class="wrap">
+    <div class="center">
+      <h2 class="h2">What HR teams and employees say</h2>
+      <div class="score"><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><use href="#glogo"/></svg><b>5.0</b><span><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><br>327 Google reviews</span></div>
+    </div>
+
+    <div class="companies">
+      <blockquote class="co"><p>&ldquo;We have been working with Rudolf for over a year, and his regular office visits have become something our team genuinely looks forward to.&rdquo;</p><footer><img src="/images/logos/logo-momentum.png" alt="" width="210" height="41">Momentum Group</footer></blockquote>
+      <blockquote class="co"><p>&ldquo;Looking after our employees&rsquo; wellbeing is a priority for us at Hudson, and the office massage sessions quickly became something our people genuinely looked forward to. Rudolf and his team made everything easy to coordinate.&rdquo;</p><footer><img src="/images/logos/logo-hudson.png" alt="" width="563" height="239">Hudson</footer></blockquote>
+      <blockquote class="co"><p>&ldquo;Their team is incredibly helpful, professional, and prompt, making the entire process seamless while supporting our commitment to employee wellbeing.&rdquo;</p><footer><img src="/images/logos/logo-medirect.png" alt="" width="210" height="51">MeDirect</footer></blockquote>
+    </div>
+
+    <div class="reviews" tabindex="0" role="region" aria-label="Google reviews">
+      <blockquote class="review"><header><img src="/images/reviews/natalie-couto.webp" alt="" loading="lazy" width="80" height="80"><div><strong>Natalie Couto</strong><small>Google review</small></div><svg class="g" viewBox="0 0 48 48" aria-label="Google"><use href="#glogo"/></svg></header><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>As part of our company Wellbeing Campaign, we had Rudolph provide massages for the day; it was amazing! You don't realise how much tension you hold while working at an office desk. Rudolph's energy is so positive and calming. <mark>I would definitely recommend his service to any office team.</mark></p></blockquote>
+      <blockquote class="review"><header><img src="/images/reviews/davinia-agius.webp" alt="" loading="lazy" width="80" height="80"><div><strong>Davinia Agius</strong><small>Google review</small></div><svg class="g" viewBox="0 0 48 48" aria-label="Google"><use href="#glogo"/></svg></header><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>We have had the pleasure of welcoming Rudolf to our office for <mark>several Massage Day sessions</mark> and the experience has always been amazing - incredibly relaxing &amp; a perfect way to recharge during the workday.</p></blockquote>
+      <blockquote class="review"><header><img src="/images/reviews/asna-eram.webp" alt="" loading="lazy" width="80" height="80"><div><strong>Asna Eram</strong><small>Google review</small></div><svg class="g" viewBox="0 0 48 48" aria-label="Google"><use href="#glogo"/></svg></header><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Very professional service. They come to the office with their upright chair equipment and the massages are done <mark>very professionally and in a discreet manner.</mark></p></blockquote>
+      <blockquote class="review"><header><img src="/images/reviews/marcus-lenker.webp" alt="" loading="lazy" width="80" height="80"><div><strong>Marcus Lenker</strong><small>Google review</small></div><svg class="g" viewBox="0 0 48 48" aria-label="Google"><use href="#glogo"/></svg></header><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Having Rudolph from Office Massage Malta provide massages for our team has been an absolute delight! Every time he graces our office with his presence, <mark>it's like a mini-retreat</mark> that leaves us all feeling incredibly relaxed and rejuvenated. [&hellip;] I can confidently say that his visits have become a highlight for me and the entire team.</p></blockquote>
+      <blockquote class="review"><header><img src="/images/reviews/karen-martin.webp" alt="" loading="lazy" width="80" height="80"><div><strong>Karen Martin</strong><small>Google review</small></div><svg class="g" viewBox="0 0 48 48" aria-label="Google"><use href="#glogo"/></svg></header><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p><mark>Second time he&rsquo;s come to Greentube</mark> to provide the most wonderful chair massage. Highly professional and recommended.</p></blockquote>
+      <blockquote class="review"><header><img src="/images/reviews/luke-sultana.webp" alt="" loading="lazy" width="80" height="80"><div><strong>Luke Sultana</strong><small>Google review</small></div><svg class="g" viewBox="0 0 48 48" aria-label="Google"><use href="#glogo"/></svg></header><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Rudolf is very professional, polite, and well mannered. Very nice massage! <mark>Always a pleasure having him in the office.</mark></p></blockquote>
+    </div>
+    <p class="reviews__foot">Real reviews from <a href="https://www.google.com/maps/place/Office+Massage+Malta/@35.9351506,14.37835,11z/data=!4m8!3m7!1s0x42a7bdf71da13dc5:0x204d9adab56077a!8m2!3d35.9351506!4d14.37835!9m1!1b1" target="_blank" rel="noopener">Office Massage Malta&rsquo;s Google profile</a>.</p>
+    <div class="cta-row" style="margin-inline:auto"><a class="btn" href="#quote">Discuss massage for your team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section class="section" id="founder">
+  <div class="wrap founder">
+    <div class="founder__pic">
+      <img src="/images/rudolf-720.webp" alt="Rudolf Meszesi, founder of Office Massage Malta" loading="lazy" width="720" height="720">
+      <div class="founder__badge"><strong>Rudolf Meszesi</strong><span>Founder and massage therapist</span></div>
+    </div>
+    <div>
+      <h2 class="h2">The person who comes to your office</h2>
+      <p class="lead">Rudolf founded Office Massage Malta in 2019. He visits offices, hotels and production sites across the island, from teams of five to workplaces with 200+ employees.</p>
+      <p class="lead">Many clients have been booking him back for years. They tell him the visits become something their teams genuinely look forward to.</p>
+      <ul class="facts">
+        <li><b>20+ years</b><span>as a massage therapist</span></li>
+        <li><b>Since 2019</b><span>supporting teams across Malta</span></li>
+        <li><b>327</b><span>Google reviews, rated 5.0</span></li>
+        <li><b>Qualified</b><span>personal trainer</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section tint">
+  <div class="wrap narrow">
+    <h2 class="h2">Questions HR usually asks</h2>
+    <div class="faq">
+      <details><summary>How much does it cost?</summary><p>A full day is &euro;450. Half days are also available, and regular packages come at a lower price per day. Tell us your team size and we&rsquo;ll send a quote within one working day.</p></details>
+      <details><summary>What&rsquo;s the minimum team size?</summary><p>Usually five people. With one massage therapist, a half day works well for up to 10 people and a full day for up to 18. Larger teams are normally spread across several days.</p></details>
+      <details><summary>How much space do we need?</summary><p>A small meeting room or a quiet corner is enough. We bring the massage chair and everything else. Colleagues stay fully clothed and we use no oils or creams, so there is nothing to prepare or clean up.</p></details>
+      <details><summary>Will it interrupt the working day?</summary><p>Each person is away for one slot of 15 to 25 minutes, chosen in advance, and goes straight back to work afterwards.</p></details>
+      <details><summary>Who organises the time slots?</summary><p>We do. Before each visit we send a booking timetable and your colleagues choose their own slots.</p></details>
+      <details><summary>Can we book regular visits?</summary><p>Yes, and you can start with a single day first. Many clients book monthly or every two weeks, and some teams have been booking regularly for years.</p></details>
+      <details><summary>Can you come to company events or adjust the hours?</summary><p>Yes. A typical full day runs from 9:00am to 3:00pm, and we can adjust timing where possible. We also come to appreciation days, wellbeing weeks and company events.</p></details>
+      <details><summary>Where in Malta do you work?</summary><p>Across the island, at offices, hotels and production sites.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap narrow">
+    <h2 class="h2">Give your team something they&rsquo;ll look forward to</h2>
+    <p class="lead">Tell us your team size. Rudolf replies within one working day with a quote and available dates.</p>
+    <div class="cta-row" style="margin-inline:auto"><a class="btn" href="#quote">Discuss massage for your team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <small>About a minute. No obligation.</small>
+  </div>
+</section>
+</main>
+
+<div class="sticky off" id="sticky"><a class="btn" href="#quote">Discuss massage for your team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+
+<!-- After the form: thank you + book a call -->
+<main id="done" class="done" hidden>
+  <div class="wrap narrow">
+    <img class="face" src="/images/rudolf-720.webp" alt="Rudolf Meszesi">
+    <h1 id="doneTitle" tabindex="-1"></h1>
+    <p class="lead" id="doneLead"></p>
+    <iframe class="booking" id="booking" title="Book a short call with Rudolf" hidden></iframe>
+    <div class="cta-row"><a class="btn btn--wa" id="waBtn" href="https://wa.me/35699634045" target="_blank" rel="noopener">Message Rudolf on WhatsApp</a></div>
+  </div>
+</main>
+
+<div class="cookies" id="cookies" role="region" aria-label="Cookies" hidden>
+  <p>Allow a Meta cookie to measure our ads? <a href="https://officemassagemalta.com/cookies/" target="_blank" rel="noopener">Details</a></p>
+  <button type="button" data-consent="no">Decline</button><button type="button" data-consent="yes">Accept</button>
+</div>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="/images/logo-mark-white.webp" alt="" width="38" height="38"><span>Office Massage Malta</span></a>
+    <p>On-site chair massage for workplaces across Malta since 2019.</p>
+    <p><a href="mailto:info@officemassagemalta.com">info@officemassagemalta.com</a> · <a href="https://officemassagemalta.com/privacy/" target="_blank" rel="noopener">Privacy notice</a> · <button type="button" id="cookieOpen" style="padding:0;border:0;background:none;color:#fff;text-decoration:underline;cursor:pointer">Cookie settings</button></p>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="glogo" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></symbol>
+</svg>
+
+<script>
+{
+  // Inbound webhook of The Growth Apex. Until it is set, the thank-you page asks the visitor to send the details on WhatsApp.
+  var WEBHOOK_URL = '';
+  // Rudolf's calendar embed link. When set, it opens right after the form.
+  var BOOKING_URL = '';
+  // Same pixel as officemassagemalta.com. Loads only after the visitor accepts, and never on localhost.
+  var PIXEL_ID = '1038015688747235';
+  var SOURCE = 'office-massage-malta-lp';
+
+  var form = document.getElementById('quote');
+  var questions = [].slice.call(form.querySelectorAll('.q'));
+  var back = document.getElementById('qBack');
+  var submitBtn = document.getElementById('qSubmit');
+  var sticky = document.getElementById('sticky');
+  var answers = {};
+  var current = 0;
+  var watcher;
+  questions.forEach(function (q) { q.querySelector('.q__title').tabIndex = -1; });
+
+  function show(i) {
+    current = i;
+    questions.forEach(function (q, n) { q.hidden = n !== i; });
+    back.hidden = i === 0;
+    document.getElementById('qCount').textContent = 'Step ' + (i + 1) + ' of ' + questions.length;
+    document.getElementById('qBar').style.width = (i + 1) / questions.length * 100 + '%';
+  }
+  function go(i) { show(i); questions[i].querySelector('.q__title').focus({ preventScroll: true }); }
+  function valid() {
+    return [].slice.call(questions[current].querySelectorAll('input')).every(function (input) { return input.reportValidity(); });
+  }
+
+  form.addEventListener('click', function (e) {
+    var opt = e.target.closest('.opt');
+    if (opt) { answers[opt.closest('.q').dataset.field] = opt.dataset.value; go(current + 1); return; }
+    if (e.target.closest('[data-next]') && valid()) go(current + 1);
+  });
+  back.addEventListener('click', function () { go(current - 1); });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (current !== questions.length - 1) { if (valid()) go(current + 1); return; }
+    if (!valid()) return;
+    submitBtn.disabled = true;
+    sendLead().then(showDone);
+  });
+
+  function collect() {
+    var params = new URLSearchParams(location.search);
+    var data = Object.assign({ source: SOURCE, page: location.href }, answers);
+    new FormData(form).forEach(function (value, key) { data[key] = String(value).trim(); });
+    var parts = (data.name || '').split(/\s+/);
+    data.firstName = parts[0];
+    data.lastName = parts.slice(1).join(' ');
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid'].forEach(function (key) {
+      if (params.get(key)) data[key] = params.get(key);
+    });
+    return data;
+  }
+  var lead;
+  // Resolves to true only when the CRM confirmed it has the lead.
+  function sendLead() {
+    lead = collect();
+    if (!WEBHOOK_URL) { console.warn('WEBHOOK_URL is empty, lead not sent:', lead); return Promise.resolve(false); }
+    return fetch(WEBHOOK_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead), keepalive: true })
+      .then(function (res) { return res.ok; })
+      .catch(function (err) { console.error('Lead post failed', err); return false; });
+  }
+
+  function showDone(sent) {
+    if (sent && window.fbq) fbq('track', 'Lead');
+    if (watcher) watcher.disconnect();
+    sticky.hidden = true;
+    document.getElementById('landing').hidden = true;
+    document.querySelector('.top .btn').hidden = true;
+    document.getElementById('done').hidden = false;
+    var booking = sent && BOOKING_URL;
+    document.getElementById('doneTitle').textContent = sent ? 'Thank you, ' + lead.firstName + '. Your request is with Rudolf.' : 'One last step, ' + lead.firstName + '.';
+    document.getElementById('doneLead').textContent = booking ? 'Pick a time for a short call and he will have your quote and available dates ready.'
+      : sent ? 'He replies within one working day with a quote and available dates for your team.'
+      : 'Send your request to Rudolf on WhatsApp. The message is already written with your answers, and he replies within one working day.';
+    var msg = 'Hi Rudolf, I would like a quote for office massage.\n' + [
+      ['Company', lead.company], ['Location', lead.location], ['Team size', lead.team_size], ['Planning', lead.planning],
+      ['Name', lead.name + ' (' + lead.role + ')'], ['Email', lead.email], ['Phone', lead.phone]
+    ].map(function (r) { return r[0] + ': ' + r[1]; }).join('\n');
+    document.getElementById('waBtn').href = 'https://wa.me/35699634045?text=' + encodeURIComponent(msg);
+    if (booking) {
+      var url = new URL(BOOKING_URL), frame = document.getElementById('booking');
+      [['first_name', lead.firstName], ['last_name', lead.lastName], ['email', lead.email], ['phone', lead.phone]].forEach(function (f) { url.searchParams.set(f[0], f[1]); });
+      frame.src = url.href;
+      frame.hidden = false;
+    }
+    window.scrollTo(0, 0);
+    document.getElementById('doneTitle').focus({ preventScroll: true });
+  }
+
+  // Meta pixel, only with consent
+  var cookies = document.getElementById('cookies');
+  function store(value) { try { if (value) localStorage.setItem('omm-lp-consent', value); return localStorage.getItem('omm-lp-consent'); } catch (e) { return null; } }
+  function loadPixel() {
+    if (window.fbq || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return;
+    var n = window.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+    window._fbq = n; n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+    var s = document.createElement('script'); s.async = true; s.src = 'https://connect.facebook.net/en_US/fbevents.js'; document.head.appendChild(s);
+    fbq('init', PIXEL_ID); fbq('track', 'PageView');
+  }
+  cookies.addEventListener('click', function (e) {
+    var choice = e.target.dataset.consent;
+    if (!choice) return;
+    var hadPixel = !!window.fbq;
+    store(choice); cookies.hidden = true;
+    if (choice === 'yes') loadPixel(); else if (hadPixel) fbq('consent', 'revoke');
+  });
+  document.getElementById('cookieOpen').addEventListener('click', function () { cookies.hidden = false; });
+  if (store() === 'yes') loadPixel(); else if (store() !== 'no') {
+    // Ask on the first scroll or tap, so the first screen stays clean.
+    var ask = function () { cookies.hidden = !!store(); removeEventListener('scroll', ask); form.removeEventListener('click', ask); };
+    addEventListener('scroll', ask, { passive: true });
+    form.addEventListener('click', ask);
+  }
+
+  if ('IntersectionObserver' in window) {
+    // Sticky CTA hides while the form or another button is on screen.
+    var inView = new Set();
+    watcher = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) inView.add(e.target); else inView.delete(e.target); });
+      sticky.classList.toggle('off', inView.size > 0);
+    });
+    document.querySelectorAll('#quote, #landing .btn, .final').forEach(function (el) { watcher.observe(el); });
+  }
+
+  // Second copy of the logos so the marquee loops without a gap.
+  var logos = document.querySelector('#marquee ul'), copy = logos.cloneNode(true);
+  copy.setAttribute('aria-hidden', 'true');
+  logos.after(copy);
+
+  show(0);
+}
+</script>
+</body>
+</html>
